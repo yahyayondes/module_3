@@ -1,0 +1,8 @@
+id,name,first,last,frames_seen,span,coverage
+2,person,23,72,50,50,1.0
+3,person,180,250,70,71,0.986
+4,person,181,240,60,60,1.0
+6,person,339,402,64,64,1.0
+7,person,342,405,64,64,1.0
+8,person,354,401,48,48,1.0
+13,person,523,560,37,38,0.974

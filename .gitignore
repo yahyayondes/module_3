@@ -1,0 +1,18 @@
+# Sanal ortam ve Python önbelleği
+.venv/
+__pycache__/
+
+# Videolar büyük ve zaten indirilebiliyor (scripts/download_data.sh)
+data/
+
+# Model ağırlıkları ilk çalıştırmada kendiliğinden iniyor
+*.pt
+
+# Çıktı videoları büyük; CSV ve PNG'leri ise sonuçları göstermek için repoda tutuyorum
+outputs/**/*.mp4
+
+# Çalıştırma kayıtları
+logs/
+
+# Windows'tan kopyalanan dosyaların yanında oluşan gereksiz dosyalar
+*:Zone.Identifier

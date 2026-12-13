@@ -1,0 +1,12 @@
+id,name,first,last,frames_seen,span,coverage
+1,person,16,84,69,69,1.0
+6,car,178,229,48,52,0.923
+15,tennis racket,305,350,43,46,0.935
+40,person,342,348,7,7,1.0
+44,person,485,555,71,71,1.0
+45,tennis racket,510,541,26,32,0.812
+48,boat,528,542,15,15,1.0
+49,sports ball,529,549,21,21,1.0
+50,tennis racket,534,590,49,57,0.86
+55,car,541,589,49,49,1.0
+70,person,570,590,17,21,0.81
